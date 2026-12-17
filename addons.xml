@@ -16,7 +16,7 @@
   </extension>
 </addon>
 
-    <addon id="plugin.program.cleaner.custom" name="[B][COLOR aqua]מנקה נתיבים מותאם אישית[/COLOR][/B]" version="1.2.0" provider-name="[B][COLOR aqua]YOS.SOY[/COLOR][/B]">
+    <addon id="plugin.program.cleaner.custom" name="[B][COLOR aqua]מנקה נתיבים מותאם אישית[/COLOR][/B]" version="1.2.1" provider-name="[B][COLOR aqua]YOS.SOY[/COLOR][/B]">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
   </requires>
